@@ -1,0 +1,117 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1e1e2f;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #5a8089;
+  padding: 20px;
+  border-radius: 15px;
+  width: 280px;
+}
+
+#display {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3a3a43;
+  color: #485252;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #3e3e5e;
+  color: white;
+  transition:
+    transform 0.2s,
+    background 0.3s;
+}
+
+button:hover {
+  background: #5a5aff;
+  transform: scale(1.05);
+}
+
+.equals {
+  grid-row: span 2;
+  background: #ff9800;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.container {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  width: 200px;
+}
+
+.history {
+  background: #252537;
+  padding: 12px;
+  border-radius: 10px;
+  color: #ddd;
+}
+
+.history h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.history li {
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  background: #1b1b2b;
+  cursor: pointer;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.mode button,
+.memory button,
+.history button {
+  padding: 6px 8px;
+  margin-right: 6px;
+  background: #3e3e5e;
+  border-radius: 6px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
