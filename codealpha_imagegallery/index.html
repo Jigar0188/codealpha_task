@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Professional image gallery with advanced filtering and lightbox"
+    />
+    <title>ImageGallery - Premium Image Collection</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">ImageGallery</h1>
+        <p class="tagline">Explore Beautiful Photography</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <!-- Search Bar -->
+      <div class="search-section">
+        <input
+          type="text"
+          id="search"
+          class="search-input"
+          placeholder="Search images..."
+        />
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Images</button>
+        <button class="filter-btn" data-filter="nature">🌿 Nature</button>
+        <button class="filter-btn" data-filter="people">👥 People</button>
+        <button class="filter-btn" data-filter="tech">💻 Technology</button>
+        <button class="filter-btn" data-filter="urban">🏗️ Urban</button>
+      </div>
+
+      <!-- Gallery Counter -->
+      <div class="gallery-info">
+        <p id="image-count">Showing <span id="visible-count">0</span> images</p>
+      </div>
+
+      <!-- Gallery -->
+      <div class="gallery">
+        <img
+          src="images/nature1.jpg"
+          data-category="nature"
+          alt="Mountain landscape"
+        />
+        <img
+          src="images/nature2.jpg"
+          data-category="nature"
+          alt="Forest pathway"
+        />
+        <img
+          src="images/nature3.jpg"
+          data-category="nature"
+          alt="Ocean sunset"
+        />
+        <img
+          src="images/person1.jpg"
+          data-category="people"
+          alt="Professional meeting"
+        />
+
+        <img
+          src="images/tech1.jpg"
+          data-category="tech"
+          alt="Modern workspace"
+        />
+
+        <img src="images/urban1.jpg" data-category="urban" alt="City skyline" />
+        <img src="images/urban2.jpg" data-category="urban" alt="Urban street" />
+        <img
+          src="images/urban3.jpg"
+          data-category="urban"
+          alt="City at night"
+        />
+        <img
+          src="images/tech2.jpg"
+          data-category="tech"
+          alt="Tech conference"
+        />
+        <img
+          src="images/tech3.jpg"
+          data-category="tech"
+          alt="Futuristic technology"
+        />
+        <img
+          src="images/person2.jpg"
+          data-category="people"
+          alt="Smiling person"
+        />
+        <img
+          src="images/person3.jpg"
+          data-category="people"
+          alt="Group of people"
+        />
+
+        />
+      </div>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <span id="close" class="close-btn">&times;</span>
+      <button id="prev" class="lightbox-btn prev-btn">&#10094;</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" alt="Full resolution image" />
+        <div class="lightbox-info">
+          <p id="image-info">
+            <span id="current-index">1</span> / <span id="total-images">4</span>
+          </p>
+        </div>
+      </div>
+      <button id="next" class="lightbox-btn next-btn">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 PhotoGallery. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
